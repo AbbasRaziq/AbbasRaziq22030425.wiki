@@ -17,7 +17,7 @@ The LabClass class represents an enrolment list for one lab class. It stores the
 ## Testing   
 
 [Requirements Testing Part 1](https://github.com/AbbasRaziq/AbbasRaziq22030425/blob/master/app01-lab-classes/c0452Labclass)   
-[Requirements Testing Part 2](https://github.com/100141821/BlueJ/blob/master/app01-lab-classes/Testing.txt)   
+[Requirements Testing Part 2](https://github.com/AbbasRaziq/AbbasRaziq22030425/blob/master/app01-lab-classes/Testing.txt)   
 
 ## Evaluation
 1. LabClass can access multiple students, but a Student can not access LabClass
