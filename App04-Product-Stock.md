@@ -18,6 +18,6 @@ For testing purposes at least 10 products should be in the stock list.
 ## Design
 ![Class Diagram](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/App04-classes.jpg)
 ## Testing
-[Requirements Testing](https://github.com/AbbasRaziq/AbbasRaziq22030425/blob/master/app03-studentGrades/testing)
+[Requirements Testing](https://github.com/AbbasRaziq/AbbasRaziq22030425/blob/master/app04-products/Testing)
 ## Evaluation
 <em>To be replaced by the student</em>
