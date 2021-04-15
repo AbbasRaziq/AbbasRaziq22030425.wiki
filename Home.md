@@ -2,7 +2,7 @@ Welcome to Abbas Raziq's Wiki
 # Wiki Home Page: Abbas Raziq ID: 
 ## BSc (Hons) Digital and Technology Solutions
 I have enrolled in this course to learn more about the software side of computing but to also achieve a degree. My employee wishes me to have a degree in computing. 
-## CO452 Lesson : Fri 12:00 - 02:00 Andrew Stephenson
+## CO452 Lesson : Fri 16:00 - 17:30 Nicholas Day
 ## Course Work Assessment Part A
 1. [App01: LabClass](https://github.com/AbbasRaziq/AbbasRaziq22030425/wiki/App01-Lab-Classes)   
 2. [App02: Ticket Machine](https://github.com/AbbasRaziq/AbbasRaziq22030425/wiki/App02-Ticket-Machine)   
